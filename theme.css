@@ -329,7 +329,7 @@ body {
 
 /* Light: white page, pale gray sidebar. */
 .theme-light.knurl-enamel {
-	--knurl-ink: #1b1e24;
+	--knurl-ink: #1c1e21;
 	--color-base-00: #fbfbfb;
 	--color-base-05: #f8f8f8;
 	--color-base-10: #f1f1f1;
@@ -340,8 +340,8 @@ body {
 	--color-base-40: #b1b1b1;
 	--color-base-50: #6d6d6d;
 	--color-base-60: #616161;
-	--color-base-70: #50535b;
-	--color-base-100: #30343b;
+	--color-base-70: #515358;
+	--color-base-100: #323438;
 	--text-highlight-bg: #fde89a;
 	--color-red: #cd1526;
 	--color-orange: #aa4900;
@@ -390,19 +390,19 @@ body {
 /* Dark: neutral graphite. The sidebar is a little lighter than the page. */
 .theme-dark.knurl-enamel {
 	--knurl-ink: #f1f1f1;
-	--color-base-00: #14171c;
-	--color-base-05: #1b1e24;
-	--color-base-10: #1b1e24;
-	--color-base-20: #1b1e24;
-	--color-base-25: #1f2329;
-	--color-base-30: #262a30;
-	--color-base-35: #30343b;
-	--color-base-40: #50535b;
+	--color-base-00: #15171a;
+	--color-base-05: #1c1e21;
+	--color-base-10: #1c1e21;
+	--color-base-20: #1c1e21;
+	--color-base-25: #212326;
+	--color-base-30: #282a2e;
+	--color-base-35: #323438;
+	--color-base-40: #515358;
 	--color-base-50: #9f9f9f;
 	--color-base-60: #ababab;
 	--color-base-70: #b1b1b1;
 	--color-base-100: #d1d1d1;
-	--menu-background: #1f2329;
+	--menu-background: #212326;
 	--text-highlight-bg: #4f3d09;
 	--color-red: #ff5c59;
 	--color-orange: #fa8c52;
