@@ -69,8 +69,8 @@ body {
 
 	--code-size: 0.9em;
 	--code-comment: var(--text-faint);
-	--code-punctuation: var(--text-muted);
-	--code-operator: var(--text-muted);
+	--code-punctuation: var(--text-normal);
+	--code-operator: var(--text-normal);
 }
 
 /* Not variables: a paler, lower underline until a link is pointed at. Harmless if the classes ever go away. */
