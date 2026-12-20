@@ -9,7 +9,7 @@ settings:
         title: Accent
         type: class-select
         allowEmpty: false
-        default: knurl-cobalt
+        default: knurl-poster
         options:
 {options}
 */
@@ -60,8 +60,6 @@ body {
 	--code-comment: var(--text-faint);
 	--code-punctuation: var(--text-muted);
 	--code-operator: var(--text-muted);
-	--code-keyword: var(--text-accent);
-	--code-tag: var(--text-accent);
 }
 
 /* Not variables: a paler, lower underline until a link is pointed at. Harmless if the classes ever go away. */
