@@ -7,7 +7,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).parent
-DEFAULT_ACCENT = "cobalt"
+DEFAULT_ACCENT = "poster"
 
 # IBM Plex Sans and Mono, cut to Latin and to weights 400-525. Their license reserves the name "Plex", so the copies are renamed.
 # The heaviest weight is declared as 600 because browsers fake a bold for any font that claims to stop below that.
@@ -47,17 +47,17 @@ def hexes(colors):
 
 
 palette = json.loads((ROOT / "palette.json").read_text())
-grays = {f"gray-{step}": color["hex"] for step, color in palette["gray"].items()}
 options = "\n".join(
     f"            -\n                label: {accent.title()}\n                value: knurl-{accent}" for accent in palette["accent"]
 )
 parts = [fill("base", {"options": options})]
 
+signals = {}
 for mode in ("light", "dark"):
-    signals = {name: color[mode]["hex"] for name, color in palette["signal"].items()}
-    lines = [f"\t--color-{name}: {color};" for name, color in signals.items()]
-    lines += [f"\t--color-{name}-rgb: {', '.join(map(str, rgb(color)))};" for name, color in signals.items()]
-    parts.append(fill(mode, grays | {"highlight": palette["highlight"][mode]["hex"], "signals": "\n".join(lines)}))
+    hexes_ = {name: color[mode]["hex"] for name, color in palette["signal"].items()}
+    lines = [f"\t--color-{name}: {color};" for name, color in hexes_.items()]
+    lines += [f"\t--color-{name}-rgb: {', '.join(map(str, rgb(color)))};" for name, color in hexes_.items()]
+    signals[mode] = {"highlight": palette["highlight"][mode]["hex"], "signals": "\n".join(lines)}
 
 for accent, modes in palette["accent"].items():
     for mode, shades in modes.items():
@@ -68,7 +68,9 @@ for accent, modes in palette["accent"].items():
         colors["selection"] = colors["selected" if mode == "light" else "mark"]
         # The default accent also applies when the Style Settings plugin isn't there to pick one.
         colors["selector"] = f".theme-{mode}" + ("" if accent == DEFAULT_ACCENT else f".knurl-{accent}")
-        parts.append(fill("accent", colors))
+        # Each accent brings its own grounds, so the mode's grays go under its selector too.
+        grounds = fill(mode, colors | signals[mode]).replace(f".theme-{mode} {{", f"{colors['selector']} {{", 1)
+        parts += [grounds, fill("accent", colors)]
 
 parts += [font_face(*face) for face in FACES]
 css = "\n".join(parts)
