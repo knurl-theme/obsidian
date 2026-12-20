@@ -15,14 +15,14 @@ settings:
                 label: Poster
                 value: knurl-poster
             -
-                label: Plywood
-                value: knurl-plywood
+                label: Brass
+                value: knurl-brass
             -
                 label: Enamel
                 value: knurl-enamel
             -
-                label: Gouache
-                value: knurl-gouache
+                label: Patina
+                value: knurl-patina
 */
 
 body {
@@ -207,7 +207,7 @@ body {
 }
 
 /* Light: white page, pale gray sidebar. */
-.theme-light.knurl-plywood {
+.theme-light.knurl-brass {
 	--knurl-ink: #1e2123;
 	--color-base-00: #f5f8fa;
 	--color-base-05: #f2f5f6;
@@ -240,7 +240,7 @@ body {
 	--color-pink-rgb: 181, 72, 140;
 }
 
-.theme-light.knurl-plywood {
+.theme-light.knurl-brass {
 	--accent-h: 37;
 	--accent-s: 88%;
 	--accent-l: 32%;
@@ -267,7 +267,7 @@ body {
 }
 
 /* Dark: neutral graphite. The sidebar is a little lighter than the page. */
-.theme-dark.knurl-plywood {
+.theme-dark.knurl-brass {
 	--knurl-ink: #ebeef0;
 	--color-base-00: #171a1c;
 	--color-base-05: #1e2123;
@@ -301,7 +301,7 @@ body {
 	--color-pink-rgb: 245, 131, 199;
 }
 
-.theme-dark.knurl-plywood {
+.theme-dark.knurl-brass {
 	--accent-h: 37;
 	--accent-s: 88%;
 	--accent-l: 32%;
@@ -449,7 +449,7 @@ body {
 }
 
 /* Light: white page, pale gray sidebar. */
-.theme-light.knurl-gouache {
+.theme-light.knurl-patina {
 	--knurl-ink: #1c2221;
 	--color-base-00: #f5f8f8;
 	--color-base-05: #f2f5f5;
@@ -482,7 +482,7 @@ body {
 	--color-pink-rgb: 181, 72, 140;
 }
 
-.theme-light.knurl-gouache {
+.theme-light.knurl-patina {
 	--accent-h: 172;
 	--accent-s: 92%;
 	--accent-l: 24%;
@@ -509,7 +509,7 @@ body {
 }
 
 /* Dark: neutral graphite. The sidebar is a little lighter than the page. */
-.theme-dark.knurl-gouache {
+.theme-dark.knurl-patina {
 	--knurl-ink: #ebeeee;
 	--color-base-00: #161b1a;
 	--color-base-05: #1c2221;
@@ -543,7 +543,7 @@ body {
 	--color-pink-rgb: 245, 131, 199;
 }
 
-.theme-dark.knurl-gouache {
+.theme-dark.knurl-patina {
 	--accent-h: 172;
 	--accent-s: 92%;
 	--accent-l: 24%;

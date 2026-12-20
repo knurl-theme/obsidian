@@ -4,8 +4,8 @@ Mid-century modernism for the working desk. A theme for [Obsidian](https://obsid
 
 <a href="https://knurl-theme.github.io">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/cobalt-dark.webp">
-    <img src="docs/screenshots/cobalt-light.webp" alt="Obsidian in Knurl Cobalt">
+    <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/poster-dark.webp">
+    <img src="docs/screenshots/poster-light.webp" alt="Obsidian in Knurl Poster">
   </picture>
 </a>
 
@@ -15,13 +15,13 @@ In Obsidian, go to **Settings → Appearance**, choose **Manage** next to **Them
 
 To install it by hand, download `manifest.json` and `theme.css` from the [latest release](https://github.com/knurl-theme/obsidian/releases/latest) and put both in `.obsidian/themes/Knurl` inside your vault.
 
-## Accents
+## Siblings
 
-Knurl starts in Cobalt. For Copper, Garnet or Malachite, install the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) plugin and choose an accent under **Knurl**.
+Knurl starts in Poster. For Brass, Enamel or Patina, install the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) plugin and choose one under **Knurl**.
 
 ## Details
 
-- **Color.** Gray for surfaces and text. The accent is for links, tags, selection and focus.
+- **Color.** Gray for surfaces and text. The sibling's color is for links, tags, selection and focus.
 - **Type.** IBM Plex Sans and IBM Plex Mono, built into the theme. Fonts you choose in Appearance take their place.
 - **Updates.** Knurl works almost entirely through Obsidian's own [CSS variables](https://docs.obsidian.md/Reference/CSS+variables/CSS+variables), so it should hold up as the app changes.
 
