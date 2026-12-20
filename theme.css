@@ -141,7 +141,7 @@ body {
 	--code-string: #00731b;
 	--code-value: #ac3373;
 	--code-important: #7f5d00;
-	--code-property: #4a4a4a;
+	--code-property: #016f63;
 	--code-function: #1c5fc4;
 }
 
@@ -202,7 +202,7 @@ body {
 	--code-string: #5eb663;
 	--code-value: #ed81b3;
 	--code-important: #cf9b10;
-	--code-property: #c0c0c0;
+	--code-property: #06baa6;
 	--code-function: #6ba4fd;
 }
 
@@ -262,7 +262,7 @@ body {
 	--code-string: #00731b;
 	--code-value: #ae3274;
 	--code-important: #b13a00;
-	--code-property: #4b4b4b;
+	--code-property: #027064;
 	--code-function: #1c5fc4;
 }
 
@@ -323,7 +323,7 @@ body {
 	--code-string: #60b865;
 	--code-value: #ef83b5;
 	--code-important: #f78669;
-	--code-property: #c2c2c2;
+	--code-property: #06baa6;
 	--code-function: #6ea6ff;
 }
 
@@ -383,7 +383,7 @@ body {
 	--code-string: #00711b;
 	--code-value: #ab2f71;
 	--code-important: #7e5b00;
-	--code-property: #4b4b4b;
+	--code-property: #016d61;
 	--code-function: #ad3a00;
 }
 
@@ -444,7 +444,7 @@ body {
 	--code-string: #61b865;
 	--code-value: #ee82b4;
 	--code-important: #d19c13;
-	--code-property: #c1c1c1;
+	--code-property: #06baa6;
 	--code-function: #f38959;
 }
 
@@ -501,11 +501,11 @@ body {
 	--nav-item-background-selected: #eaf7eb;
 	--code-keyword: #006a2e;
 	--code-tag: #006a2e;
-	--code-string: #b33b00;
+	--code-string: #1f60c5;
 	--code-value: #ad3374;
 	--code-important: #815e00;
-	--code-property: #4c4c4c;
-	--code-function: #1f60c4;
+	--code-property: #027064;
+	--code-function: #b33b00;
 }
 
 /* Dark: neutral graphite. The sidebar is a little lighter than the page. */
@@ -562,11 +562,11 @@ body {
 	--nav-item-background-selected: #172c1c;
 	--code-keyword: #5cc678;
 	--code-tag: #5cc678;
-	--code-string: #f68c5b;
+	--code-string: #72a9ff;
 	--code-value: #f285b6;
 	--code-important: #d3a01d;
-	--code-property: #c5c5c5;
-	--code-function: #71a9ff;
+	--code-property: #06baa6;
+	--code-function: #f78c5b;
 }
 
 @font-face {
