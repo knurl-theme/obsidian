@@ -1,0 +1,18 @@
+/* Light: white page, pale gray sidebar. */
+.theme-light {
+	--knurl-ink: {gray-23};
+	--color-base-00: {gray-100};
+	--color-base-05: {gray-99};
+	--color-base-10: {gray-97};
+	--color-base-20: {gray-97};
+	--color-base-25: {gray-95};
+	--color-base-30: {gray-91};
+	--color-base-35: {gray-87};
+	--color-base-40: {gray-77};
+	--color-base-50: {gray-54};
+	--color-base-60: {gray-50};
+	--color-base-70: {gray-44};
+	--color-base-100: {gray-32};
+	--text-highlight-bg: {highlight};
+{signals}
+}

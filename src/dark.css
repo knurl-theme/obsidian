@@ -1,0 +1,18 @@
+/* Dark: neutral graphite. The sidebar is a little lighter than the page. */
+.theme-dark {
+	--knurl-ink: {gray-97};
+	--color-base-00: {gray-20};
+	--color-base-05: {gray-23};
+	--color-base-10: {gray-23};
+	--color-base-20: {gray-23};
+	--color-base-25: {gray-25};
+	--color-base-30: {gray-28};
+	--color-base-35: {gray-32};
+	--color-base-40: {gray-44};
+	--color-base-50: {gray-65};
+	--color-base-60: {gray-68};
+	--color-base-70: {gray-75};
+	--color-base-100: {gray-87};
+	--text-highlight-bg: {highlight};
+{signals}
+}
