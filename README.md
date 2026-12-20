@@ -6,9 +6,9 @@ Mid-century modernism for the working desk. A theme for [Obsidian](https://obsid
 
 ## Install
 
-1. Download `manifest.json` and `theme.css` from the [latest release](https://github.com/knurl-theme/obsidian/releases/latest).
-2. Put both in a folder named `Knurl` inside your vault's `.obsidian/themes` folder.
-3. In Obsidian, go to **Settings → Appearance → Themes** and choose **Knurl**.
+In Obsidian, go to **Settings → Appearance**, choose **Manage** next to **Themes**, and search for Knurl. It's also in the [community directory](https://community.obsidian.md/themes/knurl).
+
+To install it by hand, download `manifest.json` and `theme.css` from the [latest release](https://github.com/knurl-theme/obsidian/releases/latest) and put both in `.obsidian/themes/Knurl` inside your vault.
 
 ## Accents
 
