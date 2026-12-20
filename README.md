@@ -1,4 +1,4 @@
-# Knurl
+# Knurl for Obsidian
 
 Mid-century modernism for the working desk. A theme for [Obsidian](https://obsidian.md), in light and dark.
 
