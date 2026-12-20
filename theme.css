@@ -55,6 +55,8 @@ body {
 	--link-decoration: underline;
 	--link-external-decoration: underline;
 	--link-decoration-thickness: 1px;
+	--link-unresolved-opacity: 1;
+	--link-unresolved-decoration-style: dashed;
 	--checkbox-marker-color: #ffffff;
 	--hr-thickness: 1px;
 	--blockquote-border-color: var(--color-base-40);
