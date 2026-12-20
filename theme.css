@@ -138,11 +138,11 @@ body {
 	--nav-item-background-selected: #fcf0e9;
 	--code-keyword: #931a00;
 	--code-tag: #931a00;
-	--code-string: #01731b;
-	--code-value: #af2f74;
-	--code-important: #7f5d00;
-	--code-property: #016f63;
-	--code-function: #005cd3;
+	--code-string: #416a12;
+	--code-value: #006b65;
+	--code-important: #875400;
+	--code-property: var(--text-normal);
+	--code-function: #1159b8;
 }
 
 /* Dark: neutral graphite. The sidebar is a little lighter than the page. */
@@ -193,17 +193,17 @@ body {
 	--background-modifier-border-focus: #f39784;
 	--text-accent: #f39784;
 	--text-accent-hover: #fcb5a6;
-	--text-selection: #482d22;
+	--text-selection: #492e23;
 	--tag-background: #352118;
-	--tag-background-hover: #482d22;
+	--tag-background-hover: #492e23;
 	--nav-item-background-selected: #352118;
 	--code-keyword: #f39784;
 	--code-tag: #f39784;
-	--code-string: #50af57;
-	--code-value: #e677ab;
-	--code-important: #f8c147;
-	--code-property: #0aaf9d;
-	--code-function: #5c9bff;
+	--code-string: #a8c06e;
+	--code-value: #6ec4bd;
+	--code-important: #ecc36d;
+	--code-property: var(--text-normal);
+	--code-function: #7ab1ed;
 }
 
 /* Light: white page, pale gray sidebar. */
@@ -259,11 +259,11 @@ body {
 	--nav-item-background-selected: #f9f2e2;
 	--code-keyword: #825901;
 	--code-tag: #825901;
-	--code-string: #1a7226;
-	--code-value: #a43d71;
-	--code-important: #8d2d00;
-	--code-property: #007064;
-	--code-function: #195fc7;
+	--code-string: #416a12;
+	--code-value: #006b65;
+	--code-important: #a9380e;
+	--code-property: var(--text-normal);
+	--code-function: #1159b8;
 }
 
 /* Dark: neutral graphite. The sidebar is a little lighter than the page. */
@@ -320,11 +320,11 @@ body {
 	--nav-item-background-selected: #2f2511;
 	--code-keyword: #d0ac40;
 	--code-tag: #d0ac40;
-	--code-string: #62ae66;
-	--code-value: #dd81ab;
-	--code-important: #f48e74;
-	--code-property: #42ae9e;
-	--code-function: #689ef3;
+	--code-string: #a8c06e;
+	--code-value: #6ec4bd;
+	--code-important: #f39875;
+	--code-property: var(--text-normal);
+	--code-function: #7ab1ed;
 }
 
 /* Light: white page, pale gray sidebar. */
@@ -380,11 +380,11 @@ body {
 	--nav-item-background-selected: #ecf3fd;
 	--code-keyword: #2447c5;
 	--code-tag: #2447c5;
-	--code-string: #00711b;
-	--code-value: #a93270;
-	--code-important: #7e5b00;
-	--code-property: #006d61;
-	--code-function: #ad3900;
+	--code-string: #416a12;
+	--code-value: #006b65;
+	--code-important: #875400;
+	--code-property: var(--text-normal);
+	--code-function: #a9380e;
 }
 
 /* Dark: neutral graphite. The sidebar is a little lighter than the page. */
@@ -435,17 +435,17 @@ body {
 	--background-modifier-border-focus: #92aff0;
 	--text-accent: #92aff0;
 	--text-accent-hover: #afc6f8;
-	--text-selection: #25334a;
+	--text-selection: #28364d;
 	--tag-background: #1c2738;
-	--tag-background-hover: #25334a;
+	--tag-background-hover: #28364d;
 	--nav-item-background-selected: #1c2738;
 	--code-keyword: #92aff0;
 	--code-tag: #92aff0;
-	--code-string: #55ad5a;
-	--code-value: #e179a9;
-	--code-important: #f6c251;
-	--code-property: #20ad9b;
-	--code-function: #ffa47c;
+	--code-string: #a8c06e;
+	--code-value: #6ec4bd;
+	--code-important: #ecc36d;
+	--code-property: var(--text-normal);
+	--code-function: #f39875;
 }
 
 /* Light: white page, pale gray sidebar. */
@@ -501,11 +501,11 @@ body {
 	--nav-item-background-selected: #e9f6f3;
 	--code-keyword: #026864;
 	--code-tag: #026864;
-	--code-string: #27722f;
-	--code-value: #a04371;
-	--code-important: #805e01;
-	--code-property: #b33b00;
-	--code-function: #2461bf;
+	--code-string: #416a12;
+	--code-value: #a9380e;
+	--code-important: #875400;
+	--code-property: var(--text-normal);
+	--code-function: #1159b8;
 }
 
 /* Dark: neutral graphite. The sidebar is a little lighter than the page. */
@@ -556,17 +556,17 @@ body {
 	--background-modifier-border-focus: #69beb8;
 	--text-accent: #69beb8;
 	--text-accent-hover: #94d0cb;
-	--text-selection: #153a32;
+	--text-selection: #183d35;
 	--tag-background: #102c26;
-	--tag-background-hover: #153a32;
+	--tag-background-hover: #183d35;
 	--nav-item-background-selected: #102c26;
 	--code-keyword: #69beb8;
 	--code-tag: #69beb8;
-	--code-string: #68ad6b;
-	--code-value: #d884a9;
-	--code-important: #edc470;
-	--code-property: #ffa983;
-	--code-function: #6d9fec;
+	--code-string: #a8c06e;
+	--code-value: #f39875;
+	--code-important: #ecc36d;
+	--code-property: var(--text-normal);
+	--code-function: #7ab1ed;
 }
 
 @font-face {

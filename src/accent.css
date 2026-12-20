@@ -20,6 +20,6 @@
 	--code-string: {string};
 	--code-value: {number};
 	--code-important: {type};
-	--code-property: {member};
+	--code-property: var(--text-normal);
 	--code-function: {function};
 }
