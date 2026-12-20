@@ -8,6 +8,7 @@
 	--interactive-accent: {fill};
 	--interactive-accent-hover: {fill-hover};
 	--text-on-accent: #ffffff;
+	--background-modifier-border-focus: {link};
 	--text-accent: {link};
 	--text-accent-hover: {link-hover};
 	--text-selection: {selection};

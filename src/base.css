@@ -41,11 +41,12 @@ body {
 	--h6-color: var(--text-muted);
 	--bold-color: var(--knurl-ink);
 
-	--link-decoration: none;
-	--link-external-decoration: none;
+	--link-decoration: underline;
+	--link-external-decoration: underline;
+	--link-decoration-thickness: 1px;
 	--checkbox-marker-color: #ffffff;
 	--hr-thickness: 1px;
-	--blockquote-border-color: var(--background-modifier-border-focus);
+	--blockquote-border-color: var(--color-base-40);
 	--blockquote-color: var(--text-muted);
 	--setting-item-name-color: var(--knurl-ink);
 	--nav-item-color-active: var(--knurl-ink);
@@ -59,6 +60,13 @@ body {
 	--code-operator: var(--text-muted);
 	--code-keyword: var(--text-accent);
 	--code-tag: var(--text-accent);
+}
+
+/* Not variables: a paler, lower underline until a link is pointed at. Harmless if the classes ever go away. */
+:is(.markdown-rendered, .metadata-container) a,
+.cm-s-obsidian :is(.cm-hmd-internal-link, .cm-link, .cm-url, .cm-underline) {
+	text-decoration-color: color-mix(in srgb, currentColor 40%, transparent);
+	text-underline-offset: 0.2em;
 }
 
 /* Not a variable: Obsidian cuts off the tails of letters in property tags. Harmless if the class ever goes away. */

@@ -52,11 +52,12 @@ body {
 	--h6-color: var(--text-muted);
 	--bold-color: var(--knurl-ink);
 
-	--link-decoration: none;
-	--link-external-decoration: none;
+	--link-decoration: underline;
+	--link-external-decoration: underline;
+	--link-decoration-thickness: 1px;
 	--checkbox-marker-color: #ffffff;
 	--hr-thickness: 1px;
-	--blockquote-border-color: var(--background-modifier-border-focus);
+	--blockquote-border-color: var(--color-base-40);
 	--blockquote-color: var(--text-muted);
 	--setting-item-name-color: var(--knurl-ink);
 	--nav-item-color-active: var(--knurl-ink);
@@ -70,6 +71,13 @@ body {
 	--code-operator: var(--text-muted);
 	--code-keyword: var(--text-accent);
 	--code-tag: var(--text-accent);
+}
+
+/* Not variables: a paler, lower underline until a link is pointed at. Harmless if the classes ever go away. */
+:is(.markdown-rendered, .metadata-container) a,
+.cm-s-obsidian :is(.cm-hmd-internal-link, .cm-link, .cm-url, .cm-underline) {
+	text-decoration-color: color-mix(in srgb, currentColor 40%, transparent);
+	text-underline-offset: 0.2em;
 }
 
 /* Not a variable: Obsidian cuts off the tails of letters in property tags. Harmless if the class ever goes away. */
@@ -93,20 +101,20 @@ body {
 	--color-base-70: #525256;
 	--color-base-100: #323235;
 	--text-highlight-bg: #fde89a;
-	--color-red: #cc2a51;
-	--color-orange: #b44e00;
+	--color-red: #cd1526;
+	--color-orange: #aa4900;
 	--color-yellow: #8c6c00;
-	--color-green: #207e28;
+	--color-green: #15761f;
 	--color-cyan: #007d87;
-	--color-blue: #0065ce;
+	--color-blue: #0063c9;
 	--color-purple: #855ac3;
 	--color-pink: #b5488c;
-	--color-red-rgb: 204, 42, 81;
-	--color-orange-rgb: 180, 78, 0;
+	--color-red-rgb: 205, 21, 38;
+	--color-orange-rgb: 170, 73, 0;
 	--color-yellow-rgb: 140, 108, 0;
-	--color-green-rgb: 32, 126, 40;
+	--color-green-rgb: 21, 118, 31;
 	--color-cyan-rgb: 0, 125, 135;
-	--color-blue-rgb: 0, 101, 206;
+	--color-blue-rgb: 0, 99, 201;
 	--color-purple-rgb: 133, 90, 195;
 	--color-pink-rgb: 181, 72, 140;
 }
@@ -122,12 +130,13 @@ body {
 	--color-base-30: #29292b;
 	--color-base-35: #323235;
 	--color-base-40: #525256;
-	--color-base-50: #8e8e94;
-	--color-base-60: #98989d;
-	--color-base-70: #adadb3;
+	--color-base-50: #a1a1a6;
+	--color-base-60: #adadb3;
+	--color-base-70: #b3b3b9;
 	--color-base-100: #d3d3d9;
+	--menu-background: #212123;
 	--text-highlight-bg: #554210;
-	--color-red: #ff8393;
+	--color-red: #ff5c59;
 	--color-orange: #fa8c52;
 	--color-yellow: #cca539;
 	--color-green: #64bd65;
@@ -135,7 +144,7 @@ body {
 	--color-blue: #6eacff;
 	--color-purple: #bd96ff;
 	--color-pink: #f583c7;
-	--color-red-rgb: 255, 131, 147;
+	--color-red-rgb: 255, 92, 89;
 	--color-orange-rgb: 250, 140, 82;
 	--color-yellow-rgb: 204, 165, 57;
 	--color-green-rgb: 100, 189, 101;
@@ -150,22 +159,23 @@ body {
 	--accent-s: 99%;
 	--accent-l: 45%;
 	--color-accent: #0171e3;
-	--color-accent-1: #0065ce;
-	--color-accent-2: #0058b4;
+	--color-accent-1: #0063c9;
+	--color-accent-2: #0056b0;
 	--interactive-accent: #0171e3;
 	--interactive-accent-hover: #0068d4;
 	--text-on-accent: #ffffff;
-	--text-accent: #0065ce;
-	--text-accent-hover: #0058b4;
+	--background-modifier-border-focus: #0063c9;
+	--text-accent: #0063c9;
+	--text-accent-hover: #0056b0;
 	--text-selection: #d7e8ff;
 	--tag-background: #ebf3ff;
 	--tag-background-hover: #d7e8ff;
 	--nav-item-background-selected: #ebf3ff;
-	--code-string: #2e7731;
-	--code-value: #a7501e;
-	--code-important: #826400;
-	--code-property: #03747e;
-	--code-function: #7a57af;
+	--code-string: #2a742e;
+	--code-value: #a44e1b;
+	--code-important: #806200;
+	--code-property: #01717b;
+	--code-function: #7754ac;
 }
 
 .theme-dark {
@@ -178,6 +188,7 @@ body {
 	--interactive-accent: #0171e3;
 	--interactive-accent-hover: #0068d4;
 	--text-on-accent: #ffffff;
+	--background-modifier-border-focus: #6eacff;
 	--text-accent: #6eacff;
 	--text-accent-hover: #97c3fe;
 	--text-selection: #103461;
@@ -196,22 +207,23 @@ body {
 	--accent-s: 84%;
 	--accent-l: 41%;
 	--color-accent: #be5611;
-	--color-accent-1: #b44e00;
-	--color-accent-2: #9f4300;
+	--color-accent-1: #aa4900;
+	--color-accent-2: #943f00;
 	--interactive-accent: #be5611;
 	--interactive-accent-hover: #b34d01;
 	--text-on-accent: #ffffff;
-	--text-accent: #b44e00;
-	--text-accent-hover: #9f4300;
+	--background-modifier-border-focus: #aa4900;
+	--text-accent: #aa4900;
+	--text-accent-hover: #943f00;
 	--text-selection: #fedfd0;
 	--tag-background: #ffefe7;
 	--tag-background-hover: #fedfd0;
 	--nav-item-background-selected: #ffefe7;
-	--code-string: #2e7731;
-	--code-value: #1867c5;
-	--code-important: #826400;
-	--code-property: #03747e;
-	--code-function: #7a57af;
+	--code-string: #2a742e;
+	--code-value: #2b66b3;
+	--code-important: #806200;
+	--code-property: #01717b;
+	--code-function: #7754ac;
 }
 
 .theme-dark.knurl-copper {
@@ -224,6 +236,7 @@ body {
 	--interactive-accent: #be5611;
 	--interactive-accent-hover: #b34d01;
 	--text-on-accent: #ffffff;
+	--background-modifier-border-focus: #fa8c52;
 	--text-accent: #fa8c52;
 	--text-accent-hover: #ffad84;
 	--text-selection: #562303;
@@ -231,7 +244,7 @@ body {
 	--tag-background-hover: #562303;
 	--nav-item-background-selected: #3b1e0e;
 	--code-string: #89c088;
-	--code-value: #7eb5ff;
+	--code-value: #87b6f5;
 	--code-important: #cab174;
 	--code-property: #78bec6;
 	--code-function: #c0a7ef;
@@ -242,22 +255,23 @@ body {
 	--accent-s: 65%;
 	--accent-l: 49%;
 	--color-accent: #cd2b52;
-	--color-accent-1: #cc2a51;
-	--color-accent-2: #ba1044;
+	--color-accent-1: #c4204b;
+	--color-accent-2: #b2003e;
 	--interactive-accent: #cd2b52;
 	--interactive-accent-hover: #c21d4a;
 	--text-on-accent: #ffffff;
-	--text-accent: #cc2a51;
-	--text-accent-hover: #ba1044;
+	--background-modifier-border-focus: #c4204b;
+	--text-accent: #c4204b;
+	--text-accent-hover: #b2003e;
 	--text-selection: #ffdddf;
 	--tag-background: #feeeef;
 	--tag-background-hover: #ffdddf;
 	--nav-item-background-selected: #feeeef;
-	--code-string: #2e7731;
-	--code-value: #a7501e;
-	--code-important: #826400;
-	--code-property: #03747e;
-	--code-function: #7a57af;
+	--code-string: #2a742e;
+	--code-value: #a44e1b;
+	--code-important: #806200;
+	--code-property: #01717b;
+	--code-function: #7754ac;
 }
 
 .theme-dark.knurl-garnet {
@@ -270,6 +284,7 @@ body {
 	--interactive-accent: #cd2b52;
 	--interactive-accent-hover: #c21d4a;
 	--text-on-accent: #ffffff;
+	--background-modifier-border-focus: #ff8393;
 	--text-accent: #ff8393;
 	--text-accent-hover: #ffaab2;
 	--text-selection: #591c26;
@@ -288,22 +303,23 @@ body {
 	--accent-s: 52%;
 	--accent-l: 35%;
 	--color-accent: #2a8630;
-	--color-accent-1: #207e28;
-	--color-accent-2: #056f16;
+	--color-accent-1: #15761f;
+	--color-accent-2: #006711;
 	--interactive-accent: #2a8630;
 	--interactive-accent-hover: #1e7d26;
 	--text-on-accent: #ffffff;
-	--text-accent: #207e28;
-	--text-accent-hover: #056f16;
+	--background-modifier-border-focus: #15761f;
+	--text-accent: #15761f;
+	--text-accent-hover: #006711;
 	--text-selection: #d7eed6;
 	--tag-background: #ebf6ea;
 	--tag-background-hover: #d7eed6;
 	--nav-item-background-selected: #ebf6ea;
-	--code-string: #1867c5;
-	--code-value: #a7501e;
-	--code-important: #826400;
-	--code-property: #03747e;
-	--code-function: #7a57af;
+	--code-string: #2b66b3;
+	--code-value: #a44e1b;
+	--code-important: #806200;
+	--code-property: #01717b;
+	--code-function: #7754ac;
 }
 
 .theme-dark.knurl-malachite {
@@ -316,13 +332,14 @@ body {
 	--interactive-accent: #2a8630;
 	--interactive-accent-hover: #1e7d26;
 	--text-on-accent: #ffffff;
+	--background-modifier-border-focus: #64bd65;
 	--text-accent: #64bd65;
 	--text-accent-hover: #8ece8d;
 	--text-selection: #123f14;
 	--tag-background: #152d15;
 	--tag-background-hover: #123f14;
 	--nav-item-background-selected: #152d15;
-	--code-string: #7eb5ff;
+	--code-string: #87b6f5;
 	--code-value: #eaa27e;
 	--code-important: #cab174;
 	--code-property: #78bec6;

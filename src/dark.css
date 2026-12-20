@@ -9,10 +9,11 @@
 	--color-base-30: {gray-28};
 	--color-base-35: {gray-32};
 	--color-base-40: {gray-44};
-	--color-base-50: {gray-65};
-	--color-base-60: {gray-68};
-	--color-base-70: {gray-75};
+	--color-base-50: {gray-71};
+	--color-base-60: {gray-75};
+	--color-base-70: {gray-77};
 	--color-base-100: {gray-87};
+	--menu-background: {gray-25};
 	--text-highlight-bg: {highlight};
 {signals}
 }
