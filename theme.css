@@ -138,11 +138,11 @@ body {
 	--nav-item-background-selected: #fcf0e9;
 	--code-keyword: #9d1c00;
 	--code-tag: #9d1c00;
-	--code-string: #00731b;
+	--code-string: #1c5fc4;
 	--code-value: #ac3373;
 	--code-important: #7f5d00;
 	--code-property: #016f63;
-	--code-function: #1c5fc4;
+	--code-function: #7c48b8;
 }
 
 /* Dark: neutral graphite. The sidebar is a little lighter than the page. */
@@ -199,11 +199,11 @@ body {
 	--nav-item-background-selected: #352118;
 	--code-keyword: #ff8f79;
 	--code-tag: #ff8f79;
-	--code-string: #5eb663;
+	--code-string: #6ba4fd;
 	--code-value: #ed81b3;
 	--code-important: #cf9b10;
 	--code-property: #06baa6;
-	--code-function: #6ba4fd;
+	--code-function: #b991f3;
 }
 
 /* Light: white page, pale gray sidebar. */
