@@ -9,7 +9,8 @@ from pathlib import Path
 ROOT = Path(__file__).parent
 DEFAULT_ACCENT = "poster"
 
-# Knurl Sans is IBM Plex Sans, cut to Latin and to weights 400-525. Its license reserves the name "Plex", so the copy is renamed.
+# Knurl Sans is Geist 1.900 (variable, upright and italic), limited to weights 400-525 and cut the same way:
+#   fontTools varLib.instancer Geist[wght].ttf wght=400:525, then pyftsubset as below
 # The heaviest weight is declared as 600 because browsers fake a bold for any font that claims to stop below that.
 # Knurl Mono is Geist Mono 1.900 (Regular, SemiBold and Italic), unhinted and cut to the same ranges:
 #   pyftsubset GeistMono-Regular.ttf --unicodes=<LATIN> --no-hinting --flavor=woff2
