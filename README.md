@@ -22,7 +22,7 @@ Knurl starts in Poster. For Brass, Enamel or Patina, install the [Style Settings
 ## Details
 
 - **Color.** Gray for surfaces and text. The theme's main color is for links, tags, selection and focus.
-- **Type.** IBM Plex Sans for text and Geist Mono for code, built into the theme. Fonts you choose in Appearance take their place.
+- **Type.** Geist for text and Geist Mono for code, built into the theme. Fonts you choose in Appearance take their place.
 - **Updates.** Knurl works almost entirely through Obsidian's own [CSS variables](https://docs.obsidian.md/Reference/CSS+variables/CSS+variables), so it should hold up as the app changes.
 
 ## Develop
@@ -31,4 +31,4 @@ Edit the files in `src` and run `python3 build.py`. The colors come from the [Kn
 
 ## License
 
-[MIT](LICENSE). IBM Plex is by IBM and Geist Mono is by Vercel, both under the SIL Open Font License ([Plex](fonts/OFL-Plex.txt), [Geist](fonts/OFL-Geist.txt)).
+[MIT](LICENSE). Geist and Geist Mono are by Vercel, under the [SIL Open Font License](fonts/OFL-Geist.txt).
