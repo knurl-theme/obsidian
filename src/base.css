@@ -62,18 +62,6 @@ body {
 	--code-operator: var(--text-normal);
 }
 
-/* Not a variable: Knurl Mono's stylistic sets, an alternate a and l (ss02, ss03) and round dots (ss08). Keyed to
-   the font's name, so a monospace font chosen in Appearance keeps its own shapes. */
-@font-feature-values "Knurl Mono" {
-	@styleset {
-		knurl: 2 3 8;
-	}
-}
-
-body {
-	font-variant-alternates: styleset(knurl);
-}
-
 /* Not variables: a paler, lower underline until a link is pointed at. Harmless if the classes ever go away. */
 :is(.markdown-rendered, .metadata-container) a,
 .cm-s-obsidian :is(.cm-hmd-internal-link, .cm-link, .cm-url, .cm-underline) {
